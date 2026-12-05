@@ -27,3 +27,4 @@ build/
 
 # Conversation exports
 *.conversation.md
+AGENTS.md
